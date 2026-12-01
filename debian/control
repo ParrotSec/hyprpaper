@@ -10,7 +10,7 @@ Build-Depends:
  libdrm-dev,
  libgles-dev,
  libhyprlang-dev (>= 0.6.0),
- libhyprtoolkit-dev (>= 0.4.1),
+ libhyprtoolkit-dev (>= 0.6.0),
  libhyprutils-dev (>= 0.2.4),
  libhyprwire-dev,
  libjpeg-dev,

@@ -1,3 +1,10 @@
+hyprpaper (0.8.5-1parrot4) echo; urgency=medium
+
+  * Rebuild against hyprtoolkit 0.6.0 (libhyprtoolkit6) and require
+    libhyprtoolkit-dev >= 0.6.0.
+
+ -- Lorenzo "Palinuro" Faletra <palinuro@parrotsec.org>  Tue, 01 Dec 2026 16:53:41 +0100
+
 hyprpaper (0.8.5-1parrot3) echo; urgency=medium
 
   * Do not enable the Hyprpaper user service automatically; Hyprland now
